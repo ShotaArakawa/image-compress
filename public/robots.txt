@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://image-compress.pages.dev/sitemap.xml
+Sitemap: https://image-compress-9uv.pages.dev/sitemap.xml
